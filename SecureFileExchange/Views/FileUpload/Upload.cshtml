@@ -1,0 +1,18 @@
+﻿@model SecureFileExchange.Models.FileUploadModel
+
+<form asp-action="Upload" method="post" enctype="multipart/form-data">
+    <div>
+        <label>Select file:</label>
+        <input asp-for="File" type="file" required />
+    </div>
+    <div>
+        <label>Lawyer Email:</label>
+        <input asp-for="LawyerEmail" type="email" required />
+    </div>
+    <button type="submit">Upload</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+        <p>@ViewBag.Message</p>
+}

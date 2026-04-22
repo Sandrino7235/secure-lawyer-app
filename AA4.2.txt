@@ -1,0 +1,3 @@
+1. Add rate limiting and account lockout – This helps prevent automated fuzzing attacks by limiting how many login attempts can be made in a short time. If too many failed attempts are detected, the account or IP can be temporarily blocked.
+
+2. Implement multi-factor authentication (MFA) – Even if an attacker guesses the correct username and password, MFA adds a second layer of security that’s much harder to bypass using automated tools like ZAP.

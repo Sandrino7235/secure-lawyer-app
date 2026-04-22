@@ -1,0 +1,14 @@
+﻿@model List<string>
+@{
+    ViewData["Title"] = "Uploaded Files";
+}
+<h2>Uploaded Files</h2>
+
+<ul>
+    @foreach (var file in Model)
+    {
+            <li>@file</li>
+    }
+</ul>
+
+<a asp-controller="FileUpload" asp-action="Upload">Upload a new file</a>
